@@ -1,0 +1,24 @@
+### Добавить задачу
+POST http://localhost:8080/tasks
+Content-Type: application/json
+
+{
+  "title": "Подготовить отчёт"
+}
+
+### Добавить вторую задачу
+POST http://localhost:8080/tasks
+Content-Type: application/json
+
+{
+  "title": "Сдать лабораторную работу"
+}
+
+### Показать список задач
+GET http://localhost:8080/tasks
+
+### Удалить первую задачу
+DELETE http://localhost:8080/tasks/1
+
+### Проверить список после удаления
+GET http://localhost:8080/tasks
